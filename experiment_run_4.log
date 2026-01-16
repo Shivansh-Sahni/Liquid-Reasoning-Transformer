@@ -1,0 +1,26 @@
+Using device: cuda
+Loading datasets...
+Train samples: 10000, Val samples: 1000
+Creating model...
+
+Model parameters: 5,610,284
+Initial learning rate: 0.0003
+Scheduler: ReduceLROnPlateau (patience=3, factor=0.5)
+Warmup: 2 epochs
+
+Starting training for 100 epochs...
+
+Epoch 1/100
+--------------------------------------------------
+Warmup LR: 0.000150
+Batch 0/625, Loss: 2.9922 (Task: 2.3210, Think: 0.6712), Steps: 30
+Traceback (most recent call last):
+  File "/home/kali/TransfomerLearningProject/main.py", line 555, in <module>
+    main()
+  File "/home/kali/TransfomerLearningProject/main.py", line 423, in main
+    train_loss = train_epoch(
+                 ^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/main.py", line 196, in train_epoch
+    per_epoch_component = (keep_excess + answer_gap) * epoch_fraction
+                           ~~~~~~~~~~~~^~~~~~~~~~~~
+RuntimeError: The size of tensor a (150) must match the size of tensor b (137) at non-singleton dimension 0

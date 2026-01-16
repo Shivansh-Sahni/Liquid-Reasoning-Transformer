@@ -1,0 +1,91 @@
+Using device: cuda
+Loading datasets...
+Train samples: 10000, Val samples: 1000
+Creating model...
+
+Model parameters: 5,610,284
+Initial learning rate: 0.0003
+Scheduler: ReduceLROnPlateau (patience=3, factor=0.5)
+Warmup: 2 epochs
+
+Starting training for 100 epochs...
+
+Epoch 1/100
+--------------------------------------------------
+Warmup LR: 0.000150
+Batch 0/625, Loss: 3.0059 (Task: 2.3190, Think: 0.6868), Steps: 30
+Batch 10/625, Loss: 2.6657 (Task: 2.2940, Think: 0.3716), Steps: 138
+Batch 20/625, Loss: 3.0714 (Task: 2.2584, Think: 0.8130), Steps: 150
+Batch 30/625, Loss: 3.0545 (Task: 2.2415, Think: 0.8130), Steps: 150
+Batch 40/625, Loss: 3.0444 (Task: 2.2314, Think: 0.8130), Steps: 150
+Batch 50/625, Loss: 3.0427 (Task: 2.2297, Think: 0.8130), Steps: 150
+Batch 60/625, Loss: 3.0414 (Task: 2.2284, Think: 0.8130), Steps: 150
+Batch 70/625, Loss: 3.0325 (Task: 2.2195, Think: 0.8130), Steps: 150
+Batch 80/625, Loss: 3.0258 (Task: 2.2128, Think: 0.8130), Steps: 150
+Batch 90/625, Loss: 3.0345 (Task: 2.2215, Think: 0.8130), Steps: 150
+Batch 100/625, Loss: 3.0292 (Task: 2.2162, Think: 0.8130), Steps: 150
+Batch 110/625, Loss: 3.0248 (Task: 2.2118, Think: 0.8130), Steps: 150
+Batch 120/625, Loss: 3.0221 (Task: 2.2091, Think: 0.8130), Steps: 150
+Batch 130/625, Loss: 3.0289 (Task: 2.2159, Think: 0.8130), Steps: 150
+Batch 140/625, Loss: 3.0327 (Task: 2.2197, Think: 0.8130), Steps: 150
+Batch 150/625, Loss: 3.0349 (Task: 2.2219, Think: 0.8130), Steps: 150
+Batch 160/625, Loss: 3.0195 (Task: 2.2065, Think: 0.8130), Steps: 150
+Batch 170/625, Loss: 3.0227 (Task: 2.2097, Think: 0.8130), Steps: 150
+Batch 180/625, Loss: 3.0267 (Task: 2.2137, Think: 0.8130), Steps: 150
+Batch 190/625, Loss: 3.0163 (Task: 2.2033, Think: 0.8130), Steps: 150
+Batch 200/625, Loss: 3.0158 (Task: 2.2028, Think: 0.8130), Steps: 150
+Batch 210/625, Loss: 3.0188 (Task: 2.2058, Think: 0.8130), Steps: 150
+Batch 220/625, Loss: 3.0175 (Task: 2.2046, Think: 0.8130), Steps: 150
+Batch 230/625, Loss: 3.0073 (Task: 2.1944, Think: 0.8129), Steps: 150
+Traceback (most recent call last):
+  File "/home/kali/TransfomerLearningProject/main.py", line 555, in <module>
+    main()
+  File "/home/kali/TransfomerLearningProject/main.py", line 423, in main
+    train_loss = train_epoch(
+                 ^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/main.py", line 170, in train_epoch
+    logits, thinking_history, num_steps, thinking_stats = model(
+                                                          ^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/main.py", line 124, in forward
+    logits, thinking_history, num_steps, thinking_metrics = self.transformer(
+                                                            ^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/Transformer.py", line 146, in forward
+    transformed = self.transformer(sequence)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/transformer.py", line 524, in forward
+    output = mod(
+             ^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/transformer.py", line 937, in forward
+    x = self.norm2(x + self._ff_block(x))
+                       ^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/transformer.py", line 962, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/functional.py", line 1697, in relu
+    result = torch.relu(input)
+             ^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

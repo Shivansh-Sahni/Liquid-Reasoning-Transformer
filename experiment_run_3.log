@@ -1,0 +1,698 @@
+Using device: cuda
+Loading datasets...
+Train samples: 10000, Val samples: 1000
+Creating model...
+
+Model parameters: 5,610,284
+Initial learning rate: 0.0003
+Scheduler: ReduceLROnPlateau (patience=3, factor=0.5)
+Warmup: 2 epochs
+
+Starting training for 100 epochs...
+
+Epoch 1/100
+--------------------------------------------------
+Warmup LR: 0.000150
+Batch 0/625, Loss: 3.3311 (Task: 2.3311, Think: 1.0000), Steps: 30
+Batch 10/625, Loss: 3.2892 (Task: 2.2892, Think: 1.0000), Steps: 30
+Batch 20/625, Loss: 3.2566 (Task: 2.2566, Think: 1.0000), Steps: 30
+Batch 30/625, Loss: 3.2457 (Task: 2.2457, Think: 1.0000), Steps: 30
+Batch 40/625, Loss: 3.2327 (Task: 2.2327, Think: 1.0000), Steps: 30
+Batch 50/625, Loss: 3.2313 (Task: 2.2313, Think: 1.0000), Steps: 30
+Batch 60/625, Loss: 3.2226 (Task: 2.2226, Think: 1.0000), Steps: 30
+Batch 70/625, Loss: 3.2198 (Task: 2.2198, Think: 1.0000), Steps: 30
+Batch 80/625, Loss: 3.2207 (Task: 2.2207, Think: 1.0000), Steps: 30
+Batch 90/625, Loss: 3.2228 (Task: 2.2228, Think: 1.0000), Steps: 30
+Batch 100/625, Loss: 3.2242 (Task: 2.2242, Think: 1.0000), Steps: 30
+Batch 110/625, Loss: 3.2150 (Task: 2.2150, Think: 1.0000), Steps: 30
+Batch 120/625, Loss: 3.2135 (Task: 2.2135, Think: 1.0000), Steps: 30
+Batch 130/625, Loss: 3.2237 (Task: 2.2237, Think: 1.0000), Steps: 30
+Batch 140/625, Loss: 3.2140 (Task: 2.2140, Think: 1.0000), Steps: 30
+Batch 150/625, Loss: 3.2106 (Task: 2.2106, Think: 1.0000), Steps: 30
+Batch 160/625, Loss: 3.2062 (Task: 2.2062, Think: 1.0000), Steps: 30
+Batch 170/625, Loss: 3.2056 (Task: 2.2056, Think: 1.0000), Steps: 30
+Batch 180/625, Loss: 3.2106 (Task: 2.2106, Think: 1.0000), Steps: 30
+Batch 190/625, Loss: 3.1947 (Task: 2.1947, Think: 1.0000), Steps: 30
+Batch 200/625, Loss: 3.2023 (Task: 2.2023, Think: 1.0000), Steps: 30
+Batch 210/625, Loss: 3.1963 (Task: 2.1963, Think: 1.0000), Steps: 30
+Batch 220/625, Loss: 3.1926 (Task: 2.1926, Think: 1.0000), Steps: 30
+Batch 230/625, Loss: 3.1863 (Task: 2.1863, Think: 1.0000), Steps: 30
+Batch 240/625, Loss: 3.1872 (Task: 2.1872, Think: 1.0000), Steps: 30
+Batch 250/625, Loss: 3.1862 (Task: 2.1862, Think: 1.0000), Steps: 30
+Batch 260/625, Loss: 3.1770 (Task: 2.1770, Think: 1.0000), Steps: 30
+Batch 270/625, Loss: 3.1806 (Task: 2.1806, Think: 1.0000), Steps: 30
+Batch 280/625, Loss: 3.1884 (Task: 2.1884, Think: 1.0000), Steps: 30
+Batch 290/625, Loss: 3.1736 (Task: 2.1736, Think: 1.0000), Steps: 30
+Batch 300/625, Loss: 3.1715 (Task: 2.1715, Think: 1.0000), Steps: 30
+Batch 310/625, Loss: 3.1586 (Task: 2.1586, Think: 1.0000), Steps: 30
+Batch 320/625, Loss: 3.1669 (Task: 2.1669, Think: 1.0000), Steps: 30
+Batch 330/625, Loss: 3.1641 (Task: 2.1641, Think: 1.0000), Steps: 30
+Batch 340/625, Loss: 3.1658 (Task: 2.1658, Think: 1.0000), Steps: 30
+Batch 350/625, Loss: 3.1547 (Task: 2.1547, Think: 1.0000), Steps: 30
+Batch 360/625, Loss: 3.1574 (Task: 2.1574, Think: 1.0000), Steps: 30
+Batch 370/625, Loss: 3.1444 (Task: 2.1444, Think: 1.0000), Steps: 30
+Batch 380/625, Loss: 3.1596 (Task: 2.1596, Think: 1.0000), Steps: 30
+Batch 390/625, Loss: 3.1565 (Task: 2.1565, Think: 1.0000), Steps: 30
+Batch 400/625, Loss: 3.1497 (Task: 2.1497, Think: 1.0000), Steps: 30
+Batch 410/625, Loss: 3.1285 (Task: 2.1285, Think: 1.0000), Steps: 30
+Batch 420/625, Loss: 3.1612 (Task: 2.1612, Think: 1.0000), Steps: 30
+Batch 430/625, Loss: 3.1451 (Task: 2.1451, Think: 1.0000), Steps: 30
+Batch 440/625, Loss: 3.1482 (Task: 2.1482, Think: 1.0000), Steps: 30
+Batch 450/625, Loss: 3.1241 (Task: 2.1241, Think: 1.0000), Steps: 30
+Batch 460/625, Loss: 3.1368 (Task: 2.1368, Think: 1.0000), Steps: 30
+Batch 470/625, Loss: 3.1180 (Task: 2.1180, Think: 1.0000), Steps: 30
+Batch 480/625, Loss: 3.1289 (Task: 2.1289, Think: 1.0000), Steps: 30
+Batch 490/625, Loss: 3.1339 (Task: 2.1339, Think: 1.0000), Steps: 30
+Batch 500/625, Loss: 3.1353 (Task: 2.1353, Think: 1.0000), Steps: 30
+Batch 510/625, Loss: 3.1100 (Task: 2.1100, Think: 1.0000), Steps: 30
+Batch 520/625, Loss: 3.1225 (Task: 2.1225, Think: 1.0000), Steps: 30
+Batch 530/625, Loss: 3.1137 (Task: 2.1137, Think: 1.0000), Steps: 30
+Batch 540/625, Loss: 3.1020 (Task: 2.1020, Think: 1.0000), Steps: 30
+Batch 550/625, Loss: 3.1118 (Task: 2.1118, Think: 1.0000), Steps: 30
+Batch 560/625, Loss: 3.1057 (Task: 2.1057, Think: 1.0000), Steps: 30
+Batch 570/625, Loss: 3.1094 (Task: 2.1094, Think: 1.0000), Steps: 30
+Batch 580/625, Loss: 3.1131 (Task: 2.1131, Think: 1.0000), Steps: 30
+Batch 590/625, Loss: 3.0800 (Task: 2.0800, Think: 1.0000), Steps: 30
+Batch 600/625, Loss: 3.1078 (Task: 2.1078, Think: 1.0000), Steps: 30
+Batch 610/625, Loss: 3.0856 (Task: 2.0856, Think: 1.0000), Steps: 30
+Batch 620/625, Loss: 3.0897 (Task: 2.0897, Think: 1.0000), Steps: 30
+Average thinking steps per puzzle: 1.88
+Average thinking epochs per puzzle: 0.06
+Average steps per thinking epoch: 30.00
+Average discarded tokens per puzzle: 0.00
+Average discard events per batch: 0.00
+Train Loss: 3.1723
+Val Loss: 2.0368, Digit Accuracy: 0.2692, Puzzle Accuracy: 0.0000, Avg Thinking Steps: 1.89, Avg Discarded Tokens: 0.00, Avg Discard Events: 0.00, Avg Thinking Epochs: 0.06, Avg Steps/Epoch: 30.00
+Current LR: 0.000150
+
+✓ New best model saved! Val Loss: 2.0368
+
+Epoch 2/100
+--------------------------------------------------
+Warmup LR: 0.000300
+Batch 0/625, Loss: 3.0503 (Task: 2.0503, Think: 1.0000), Steps: 30
+Batch 10/625, Loss: 3.0705 (Task: 2.0705, Think: 1.0000), Steps: 30
+Batch 20/625, Loss: 3.0639 (Task: 2.0639, Think: 1.0000), Steps: 30
+Batch 30/625, Loss: 3.0442 (Task: 2.0442, Think: 1.0000), Steps: 30
+Batch 40/625, Loss: 3.0672 (Task: 2.0672, Think: 1.0000), Steps: 30
+Batch 50/625, Loss: 3.0468 (Task: 2.0468, Think: 1.0000), Steps: 30
+Batch 60/625, Loss: 3.0681 (Task: 2.0681, Think: 1.0000), Steps: 30
+Batch 70/625, Loss: 3.0418 (Task: 2.0418, Think: 1.0000), Steps: 30
+Batch 80/625, Loss: 3.0603 (Task: 2.0603, Think: 1.0000), Steps: 30
+Batch 90/625, Loss: 3.0630 (Task: 2.0630, Think: 1.0000), Steps: 30
+Batch 100/625, Loss: 3.0646 (Task: 2.0646, Think: 1.0000), Steps: 30
+Batch 110/625, Loss: 3.0648 (Task: 2.0648, Think: 1.0000), Steps: 30
+Batch 120/625, Loss: 3.0702 (Task: 2.0702, Think: 1.0000), Steps: 30
+Batch 130/625, Loss: 3.0591 (Task: 2.0591, Think: 1.0000), Steps: 30
+Batch 140/625, Loss: 3.0441 (Task: 2.0441, Think: 1.0000), Steps: 30
+Batch 150/625, Loss: 3.0308 (Task: 2.0308, Think: 1.0000), Steps: 30
+Batch 160/625, Loss: 3.0291 (Task: 2.0291, Think: 1.0000), Steps: 30
+Batch 170/625, Loss: 3.0198 (Task: 2.0198, Think: 1.0000), Steps: 30
+Batch 180/625, Loss: 3.0379 (Task: 2.0379, Think: 1.0000), Steps: 30
+Batch 190/625, Loss: 3.0416 (Task: 2.0416, Think: 1.0000), Steps: 30
+Batch 200/625, Loss: 3.0359 (Task: 2.0359, Think: 1.0000), Steps: 30
+Batch 210/625, Loss: 3.0149 (Task: 2.0149, Think: 1.0000), Steps: 30
+Batch 220/625, Loss: 3.0487 (Task: 2.0487, Think: 1.0000), Steps: 30
+Batch 230/625, Loss: 3.0078 (Task: 2.0078, Think: 1.0000), Steps: 30
+Batch 240/625, Loss: 3.0410 (Task: 2.0410, Think: 1.0000), Steps: 30
+Batch 250/625, Loss: 3.0096 (Task: 2.0096, Think: 1.0000), Steps: 30
+Batch 260/625, Loss: 3.0041 (Task: 2.0041, Think: 1.0000), Steps: 30
+Batch 270/625, Loss: 3.0210 (Task: 2.0210, Think: 1.0000), Steps: 30
+Batch 280/625, Loss: 3.0058 (Task: 2.0058, Think: 1.0000), Steps: 30
+Batch 290/625, Loss: 3.0392 (Task: 2.0392, Think: 1.0000), Steps: 30
+Batch 300/625, Loss: 3.0202 (Task: 2.0202, Think: 1.0000), Steps: 30
+Batch 310/625, Loss: 3.0072 (Task: 2.0072, Think: 1.0000), Steps: 30
+Batch 320/625, Loss: 3.0110 (Task: 2.0110, Think: 1.0000), Steps: 30
+Batch 330/625, Loss: 2.9876 (Task: 1.9876, Think: 1.0000), Steps: 30
+Batch 340/625, Loss: 2.9813 (Task: 1.9813, Think: 1.0000), Steps: 30
+Batch 350/625, Loss: 2.9840 (Task: 1.9840, Think: 1.0000), Steps: 30
+Batch 360/625, Loss: 2.9783 (Task: 1.9783, Think: 1.0000), Steps: 30
+Batch 370/625, Loss: 3.0136 (Task: 2.0136, Think: 1.0000), Steps: 30
+Batch 380/625, Loss: 2.9712 (Task: 1.9712, Think: 1.0000), Steps: 30
+Batch 390/625, Loss: 2.9867 (Task: 1.9867, Think: 1.0000), Steps: 30
+Batch 400/625, Loss: 3.0271 (Task: 2.0271, Think: 1.0000), Steps: 30
+Batch 410/625, Loss: 2.9752 (Task: 1.9752, Think: 1.0000), Steps: 30
+Batch 420/625, Loss: 2.9720 (Task: 1.9720, Think: 1.0000), Steps: 30
+Batch 430/625, Loss: 2.9871 (Task: 1.9871, Think: 1.0000), Steps: 30
+Batch 440/625, Loss: 2.9825 (Task: 1.9825, Think: 1.0000), Steps: 30
+Batch 450/625, Loss: 2.9329 (Task: 1.9329, Think: 1.0000), Steps: 30
+Batch 460/625, Loss: 2.9736 (Task: 1.9736, Think: 1.0000), Steps: 30
+Batch 470/625, Loss: 2.9745 (Task: 1.9745, Think: 1.0000), Steps: 30
+Batch 480/625, Loss: 2.9446 (Task: 1.9446, Think: 1.0000), Steps: 30
+Batch 490/625, Loss: 2.9842 (Task: 1.9842, Think: 1.0000), Steps: 30
+Batch 500/625, Loss: 2.9510 (Task: 1.9510, Think: 1.0000), Steps: 30
+Batch 510/625, Loss: 2.9315 (Task: 1.9315, Think: 1.0000), Steps: 30
+Batch 520/625, Loss: 2.9556 (Task: 1.9556, Think: 1.0000), Steps: 30
+Batch 530/625, Loss: 2.9627 (Task: 1.9627, Think: 1.0000), Steps: 30
+Batch 540/625, Loss: 2.9762 (Task: 1.9762, Think: 1.0000), Steps: 30
+Batch 550/625, Loss: 2.9475 (Task: 1.9475, Think: 1.0000), Steps: 30
+Batch 560/625, Loss: 2.9274 (Task: 1.9274, Think: 1.0000), Steps: 30
+Batch 570/625, Loss: 2.9681 (Task: 1.9681, Think: 1.0000), Steps: 30
+Batch 580/625, Loss: 2.9477 (Task: 1.9477, Think: 1.0000), Steps: 30
+Batch 590/625, Loss: 2.9667 (Task: 1.9667, Think: 1.0000), Steps: 30
+Batch 600/625, Loss: 2.9326 (Task: 1.9326, Think: 1.0000), Steps: 30
+Batch 610/625, Loss: 2.9451 (Task: 1.9451, Think: 1.0000), Steps: 30
+Batch 620/625, Loss: 2.9629 (Task: 1.9629, Think: 1.0000), Steps: 30
+Average thinking steps per puzzle: 1.88
+Average thinking epochs per puzzle: 0.06
+Average steps per thinking epoch: 30.00
+Average discarded tokens per puzzle: 0.00
+Average discard events per batch: 0.00
+Train Loss: 3.0050
+Val Loss: 1.8174, Digit Accuracy: 0.3625, Puzzle Accuracy: 0.0000, Avg Thinking Steps: 1.89, Avg Discarded Tokens: 0.00, Avg Discard Events: 0.00, Avg Thinking Epochs: 0.06, Avg Steps/Epoch: 30.00
+Current LR: 0.000300
+
+✓ New best model saved! Val Loss: 1.8174
+
+Epoch 3/100
+--------------------------------------------------
+Batch 0/625, Loss: 2.8521 (Task: 1.8521, Think: 1.0000), Steps: 30
+Batch 10/625, Loss: 2.8055 (Task: 1.8055, Think: 1.0000), Steps: 30
+Batch 20/625, Loss: 2.8622 (Task: 1.8622, Think: 1.0000), Steps: 30
+Batch 30/625, Loss: 2.8655 (Task: 1.8655, Think: 1.0000), Steps: 30
+Batch 40/625, Loss: 2.8102 (Task: 1.8102, Think: 1.0000), Steps: 30
+Batch 50/625, Loss: 2.8066 (Task: 1.8066, Think: 1.0000), Steps: 30
+Batch 60/625, Loss: 2.7866 (Task: 1.7866, Think: 1.0000), Steps: 30
+Batch 70/625, Loss: 2.8297 (Task: 1.8297, Think: 1.0000), Steps: 30
+Batch 80/625, Loss: 2.8279 (Task: 1.8279, Think: 1.0000), Steps: 30
+Batch 90/625, Loss: 2.7992 (Task: 1.7992, Think: 1.0000), Steps: 30
+Batch 100/625, Loss: 2.7884 (Task: 1.7884, Think: 1.0000), Steps: 30
+Batch 110/625, Loss: 2.8390 (Task: 1.8390, Think: 1.0000), Steps: 30
+Batch 120/625, Loss: 2.8509 (Task: 1.8509, Think: 1.0000), Steps: 30
+Batch 130/625, Loss: 2.8027 (Task: 1.8027, Think: 1.0000), Steps: 30
+Batch 140/625, Loss: 2.8252 (Task: 1.8252, Think: 1.0000), Steps: 30
+Batch 150/625, Loss: 2.8380 (Task: 1.8380, Think: 1.0000), Steps: 30
+Batch 160/625, Loss: 2.8846 (Task: 1.8846, Think: 1.0000), Steps: 30
+Batch 170/625, Loss: 2.8262 (Task: 1.8262, Think: 1.0000), Steps: 30
+Batch 180/625, Loss: 2.8267 (Task: 1.8267, Think: 1.0000), Steps: 30
+Batch 190/625, Loss: 2.8206 (Task: 1.8206, Think: 1.0000), Steps: 30
+Batch 200/625, Loss: 2.8192 (Task: 1.8192, Think: 1.0000), Steps: 30
+Batch 210/625, Loss: 2.7956 (Task: 1.7956, Think: 1.0000), Steps: 30
+Batch 220/625, Loss: 2.8212 (Task: 1.8212, Think: 1.0000), Steps: 30
+Batch 230/625, Loss: 2.8642 (Task: 1.8642, Think: 1.0000), Steps: 30
+Batch 240/625, Loss: 2.8309 (Task: 1.8309, Think: 1.0000), Steps: 30
+Batch 250/625, Loss: 2.8348 (Task: 1.8348, Think: 1.0000), Steps: 30
+Batch 260/625, Loss: 2.8190 (Task: 1.8190, Think: 1.0000), Steps: 30
+Batch 270/625, Loss: 2.7741 (Task: 1.7741, Think: 1.0000), Steps: 30
+Batch 280/625, Loss: 2.8349 (Task: 1.8349, Think: 1.0000), Steps: 30
+Batch 290/625, Loss: 2.7958 (Task: 1.7958, Think: 1.0000), Steps: 30
+Batch 300/625, Loss: 2.8396 (Task: 1.8396, Think: 1.0000), Steps: 30
+Batch 310/625, Loss: 2.8264 (Task: 1.8264, Think: 1.0000), Steps: 30
+Batch 320/625, Loss: 2.7930 (Task: 1.7930, Think: 1.0000), Steps: 30
+Batch 330/625, Loss: 2.8121 (Task: 1.8121, Think: 1.0000), Steps: 30
+Batch 340/625, Loss: 2.7570 (Task: 1.7570, Think: 1.0000), Steps: 30
+Batch 350/625, Loss: 2.8149 (Task: 1.8149, Think: 1.0000), Steps: 30
+Batch 360/625, Loss: 2.8480 (Task: 1.8480, Think: 1.0000), Steps: 30
+Batch 370/625, Loss: 2.7989 (Task: 1.7989, Think: 1.0000), Steps: 30
+Batch 380/625, Loss: 2.8100 (Task: 1.8100, Think: 1.0000), Steps: 30
+Batch 390/625, Loss: 2.8259 (Task: 1.8259, Think: 1.0000), Steps: 30
+Batch 400/625, Loss: 2.8082 (Task: 1.8082, Think: 1.0000), Steps: 30
+Batch 410/625, Loss: 2.8135 (Task: 1.8135, Think: 1.0000), Steps: 30
+Batch 420/625, Loss: 2.8365 (Task: 1.8365, Think: 1.0000), Steps: 30
+Batch 430/625, Loss: 2.7543 (Task: 1.7543, Think: 1.0000), Steps: 30
+Batch 440/625, Loss: 2.8512 (Task: 1.8512, Think: 1.0000), Steps: 30
+Batch 450/625, Loss: 2.8008 (Task: 1.8008, Think: 1.0000), Steps: 30
+Batch 460/625, Loss: 2.7789 (Task: 1.7789, Think: 1.0000), Steps: 30
+Batch 470/625, Loss: 2.7517 (Task: 1.7517, Think: 1.0000), Steps: 30
+Batch 480/625, Loss: 2.7671 (Task: 1.7671, Think: 1.0000), Steps: 30
+Batch 490/625, Loss: 2.7984 (Task: 1.7984, Think: 1.0000), Steps: 30
+Batch 500/625, Loss: 2.7600 (Task: 1.7600, Think: 1.0000), Steps: 30
+Batch 510/625, Loss: 2.7615 (Task: 1.7615, Think: 1.0000), Steps: 30
+Batch 520/625, Loss: 2.8084 (Task: 1.8084, Think: 1.0000), Steps: 30
+Batch 530/625, Loss: 2.7475 (Task: 1.7475, Think: 1.0000), Steps: 30
+Batch 540/625, Loss: 2.7854 (Task: 1.7854, Think: 1.0000), Steps: 30
+Batch 550/625, Loss: 2.7494 (Task: 1.7494, Think: 1.0000), Steps: 30
+Batch 560/625, Loss: 2.7568 (Task: 1.7568, Think: 1.0000), Steps: 30
+Batch 570/625, Loss: 2.7481 (Task: 1.7481, Think: 1.0000), Steps: 30
+Batch 580/625, Loss: 2.8200 (Task: 1.8200, Think: 1.0000), Steps: 30
+Batch 590/625, Loss: 2.7913 (Task: 1.7913, Think: 1.0000), Steps: 30
+Batch 600/625, Loss: 2.7804 (Task: 1.7804, Think: 1.0000), Steps: 30
+Batch 610/625, Loss: 2.7772 (Task: 1.7772, Think: 1.0000), Steps: 30
+Batch 620/625, Loss: 2.7821 (Task: 1.7821, Think: 1.0000), Steps: 30
+Average thinking steps per puzzle: 1.88
+Average thinking epochs per puzzle: 0.06
+Average steps per thinking epoch: 30.00
+Average discarded tokens per puzzle: 0.00
+Average discard events per batch: 0.00
+Train Loss: 2.8077
+Val Loss: 1.6218, Digit Accuracy: 0.4445, Puzzle Accuracy: 0.0000, Avg Thinking Steps: 1.89, Avg Discarded Tokens: 0.00, Avg Discard Events: 0.00, Avg Thinking Epochs: 0.06, Avg Steps/Epoch: 30.00
+Current LR: 0.000300
+
+✓ New best model saved! Val Loss: 1.6218
+
+Epoch 4/100
+--------------------------------------------------
+Batch 0/625, Loss: 2.6507 (Task: 1.6507, Think: 1.0000), Steps: 30
+Batch 10/625, Loss: 2.6952 (Task: 1.6952, Think: 1.0000), Steps: 30
+Batch 20/625, Loss: 2.6202 (Task: 1.6202, Think: 1.0000), Steps: 30
+Batch 30/625, Loss: 2.6699 (Task: 1.6699, Think: 1.0000), Steps: 30
+Batch 40/625, Loss: 2.6642 (Task: 1.6642, Think: 1.0000), Steps: 30
+Batch 50/625, Loss: 2.6839 (Task: 1.6839, Think: 1.0000), Steps: 30
+Batch 60/625, Loss: 2.6525 (Task: 1.6525, Think: 1.0000), Steps: 30
+Batch 70/625, Loss: 2.6976 (Task: 1.6976, Think: 1.0000), Steps: 30
+Batch 80/625, Loss: 2.6220 (Task: 1.6220, Think: 1.0000), Steps: 30
+Batch 90/625, Loss: 2.7473 (Task: 1.7473, Think: 1.0000), Steps: 30
+Batch 100/625, Loss: 2.6238 (Task: 1.6238, Think: 1.0000), Steps: 30
+Batch 110/625, Loss: 2.6395 (Task: 1.6395, Think: 1.0000), Steps: 30
+Batch 120/625, Loss: 2.6870 (Task: 1.6870, Think: 1.0000), Steps: 30
+Batch 130/625, Loss: 2.6940 (Task: 1.6940, Think: 1.0000), Steps: 30
+Batch 140/625, Loss: 2.6976 (Task: 1.6976, Think: 1.0000), Steps: 30
+Batch 150/625, Loss: 2.6638 (Task: 1.6638, Think: 1.0000), Steps: 30
+Batch 160/625, Loss: 2.7272 (Task: 1.7272, Think: 1.0000), Steps: 30
+Batch 170/625, Loss: 2.7173 (Task: 1.7173, Think: 1.0000), Steps: 30
+Batch 180/625, Loss: 2.6459 (Task: 1.6459, Think: 1.0000), Steps: 30
+Batch 190/625, Loss: 2.7012 (Task: 1.7012, Think: 1.0000), Steps: 30
+Batch 200/625, Loss: 2.6669 (Task: 1.6669, Think: 1.0000), Steps: 30
+Batch 210/625, Loss: 2.6791 (Task: 1.6791, Think: 1.0000), Steps: 30
+Batch 220/625, Loss: 2.6762 (Task: 1.6762, Think: 1.0000), Steps: 30
+Batch 230/625, Loss: 2.6679 (Task: 1.6679, Think: 1.0000), Steps: 30
+Batch 240/625, Loss: 2.6555 (Task: 1.6555, Think: 1.0000), Steps: 30
+Batch 250/625, Loss: 2.6872 (Task: 1.6872, Think: 1.0000), Steps: 30
+Batch 260/625, Loss: 2.7024 (Task: 1.7024, Think: 1.0000), Steps: 30
+Batch 270/625, Loss: 2.5988 (Task: 1.5988, Think: 1.0000), Steps: 30
+Batch 280/625, Loss: 2.6606 (Task: 1.6606, Think: 1.0000), Steps: 30
+Batch 290/625, Loss: 2.6820 (Task: 1.6820, Think: 1.0000), Steps: 30
+Batch 300/625, Loss: 2.6143 (Task: 1.6143, Think: 1.0000), Steps: 30
+Batch 310/625, Loss: 2.6911 (Task: 1.6911, Think: 1.0000), Steps: 30
+Batch 320/625, Loss: 2.6889 (Task: 1.6889, Think: 1.0000), Steps: 30
+Batch 330/625, Loss: 2.6588 (Task: 1.6588, Think: 1.0000), Steps: 30
+Batch 340/625, Loss: 2.6638 (Task: 1.6638, Think: 1.0000), Steps: 30
+Batch 350/625, Loss: 2.7122 (Task: 1.7122, Think: 1.0000), Steps: 30
+Batch 360/625, Loss: 2.6819 (Task: 1.6819, Think: 1.0000), Steps: 30
+Batch 370/625, Loss: 2.6318 (Task: 1.6318, Think: 1.0000), Steps: 30
+Batch 380/625, Loss: 2.6512 (Task: 1.6512, Think: 1.0000), Steps: 30
+Batch 390/625, Loss: 2.6744 (Task: 1.6744, Think: 1.0000), Steps: 30
+Batch 400/625, Loss: 2.6831 (Task: 1.6831, Think: 1.0000), Steps: 30
+Batch 410/625, Loss: 2.6408 (Task: 1.6408, Think: 1.0000), Steps: 30
+Batch 420/625, Loss: 2.6229 (Task: 1.6229, Think: 1.0000), Steps: 30
+Batch 430/625, Loss: 2.6935 (Task: 1.6935, Think: 1.0000), Steps: 30
+Batch 440/625, Loss: 2.7061 (Task: 1.7061, Think: 1.0000), Steps: 30
+Batch 450/625, Loss: 2.7141 (Task: 1.7141, Think: 1.0000), Steps: 30
+Batch 460/625, Loss: 2.7116 (Task: 1.7116, Think: 1.0000), Steps: 30
+Batch 470/625, Loss: 2.6684 (Task: 1.6684, Think: 1.0000), Steps: 30
+Batch 480/625, Loss: 2.6487 (Task: 1.6487, Think: 1.0000), Steps: 30
+Batch 490/625, Loss: 2.6595 (Task: 1.6595, Think: 1.0000), Steps: 30
+Batch 500/625, Loss: 2.7169 (Task: 1.7169, Think: 1.0000), Steps: 30
+Batch 510/625, Loss: 2.6954 (Task: 1.6954, Think: 1.0000), Steps: 30
+Batch 520/625, Loss: 2.7208 (Task: 1.7208, Think: 1.0000), Steps: 30
+Batch 530/625, Loss: 2.6795 (Task: 1.6795, Think: 1.0000), Steps: 30
+Batch 540/625, Loss: 2.6866 (Task: 1.6866, Think: 1.0000), Steps: 30
+Batch 550/625, Loss: 2.6940 (Task: 1.6940, Think: 1.0000), Steps: 30
+Batch 560/625, Loss: 2.6918 (Task: 1.6918, Think: 1.0000), Steps: 30
+Batch 570/625, Loss: 2.6306 (Task: 1.6306, Think: 1.0000), Steps: 30
+Batch 580/625, Loss: 2.6853 (Task: 1.6853, Think: 1.0000), Steps: 30
+Batch 590/625, Loss: 2.6522 (Task: 1.6522, Think: 1.0000), Steps: 30
+Batch 600/625, Loss: 2.6301 (Task: 1.6301, Think: 1.0000), Steps: 30
+Batch 610/625, Loss: 2.6747 (Task: 1.6747, Think: 1.0000), Steps: 30
+Batch 620/625, Loss: 2.6811 (Task: 1.6811, Think: 1.0000), Steps: 30
+Average thinking steps per puzzle: 1.88
+Average thinking epochs per puzzle: 0.06
+Average steps per thinking epoch: 30.00
+Average discarded tokens per puzzle: 0.00
+Average discard events per batch: 0.00
+Train Loss: 2.6707
+Val Loss: 1.4884, Digit Accuracy: 0.4930, Puzzle Accuracy: 0.0000, Avg Thinking Steps: 1.89, Avg Discarded Tokens: 0.00, Avg Discard Events: 0.00, Avg Thinking Epochs: 0.06, Avg Steps/Epoch: 30.00
+Current LR: 0.000300
+
+✓ New best model saved! Val Loss: 1.4884
+
+Epoch 5/100
+--------------------------------------------------
+Batch 0/625, Loss: 2.5271 (Task: 1.5271, Think: 1.0000), Steps: 30
+Batch 10/625, Loss: 2.5637 (Task: 1.5637, Think: 1.0000), Steps: 30
+Batch 20/625, Loss: 2.5953 (Task: 1.5953, Think: 1.0000), Steps: 30
+Batch 30/625, Loss: 2.5725 (Task: 1.5725, Think: 1.0000), Steps: 30
+Batch 40/625, Loss: 2.6296 (Task: 1.6296, Think: 1.0000), Steps: 30
+Batch 50/625, Loss: 2.5860 (Task: 1.5860, Think: 1.0000), Steps: 30
+Batch 60/625, Loss: 2.5370 (Task: 1.5370, Think: 1.0000), Steps: 30
+Batch 70/625, Loss: 2.4973 (Task: 1.4973, Think: 1.0000), Steps: 30
+Batch 80/625, Loss: 2.5521 (Task: 1.5521, Think: 1.0000), Steps: 30
+Batch 90/625, Loss: 2.5245 (Task: 1.5245, Think: 1.0000), Steps: 30
+Batch 100/625, Loss: 2.5389 (Task: 1.5389, Think: 1.0000), Steps: 30
+Batch 110/625, Loss: 2.5859 (Task: 1.5859, Think: 1.0000), Steps: 30
+Batch 120/625, Loss: 2.5901 (Task: 1.5901, Think: 1.0000), Steps: 30
+Batch 130/625, Loss: 2.5374 (Task: 1.5374, Think: 1.0000), Steps: 30
+Batch 140/625, Loss: 2.5437 (Task: 1.5437, Think: 1.0000), Steps: 30
+Batch 150/625, Loss: 2.5474 (Task: 1.5474, Think: 1.0000), Steps: 30
+Batch 160/625, Loss: 2.6043 (Task: 1.6043, Think: 1.0000), Steps: 30
+Batch 170/625, Loss: 2.6141 (Task: 1.6141, Think: 1.0000), Steps: 30
+Batch 180/625, Loss: 2.6190 (Task: 1.6190, Think: 1.0000), Steps: 30
+Batch 190/625, Loss: 2.5672 (Task: 1.5672, Think: 1.0000), Steps: 30
+Batch 200/625, Loss: 2.5729 (Task: 1.5729, Think: 1.0000), Steps: 30
+Batch 210/625, Loss: 2.5456 (Task: 1.5456, Think: 1.0000), Steps: 30
+Batch 220/625, Loss: 2.5485 (Task: 1.5485, Think: 1.0000), Steps: 30
+Batch 230/625, Loss: 2.5454 (Task: 1.5454, Think: 1.0000), Steps: 30
+Batch 240/625, Loss: 2.5574 (Task: 1.5574, Think: 1.0000), Steps: 30
+Batch 250/625, Loss: 2.5887 (Task: 1.5887, Think: 1.0000), Steps: 30
+Batch 260/625, Loss: 2.5671 (Task: 1.5671, Think: 1.0000), Steps: 30
+Batch 270/625, Loss: 2.5897 (Task: 1.5897, Think: 1.0000), Steps: 30
+Batch 280/625, Loss: 2.5781 (Task: 1.5781, Think: 1.0000), Steps: 30
+Batch 290/625, Loss: 2.6093 (Task: 1.6093, Think: 1.0000), Steps: 30
+Batch 300/625, Loss: 2.5614 (Task: 1.5614, Think: 1.0000), Steps: 30
+Batch 310/625, Loss: 2.5984 (Task: 1.5984, Think: 1.0000), Steps: 30
+Batch 320/625, Loss: 2.5555 (Task: 1.5555, Think: 1.0000), Steps: 30
+Batch 330/625, Loss: 2.5957 (Task: 1.5957, Think: 1.0000), Steps: 30
+Batch 340/625, Loss: 2.5783 (Task: 1.5783, Think: 1.0000), Steps: 30
+Batch 350/625, Loss: 2.6004 (Task: 1.6004, Think: 1.0000), Steps: 30
+Batch 360/625, Loss: 2.5909 (Task: 1.5909, Think: 1.0000), Steps: 30
+Batch 370/625, Loss: 2.5326 (Task: 1.5326, Think: 1.0000), Steps: 30
+Batch 380/625, Loss: 2.6004 (Task: 1.6004, Think: 1.0000), Steps: 30
+Batch 390/625, Loss: 2.5816 (Task: 1.5816, Think: 1.0000), Steps: 30
+Batch 400/625, Loss: 2.6139 (Task: 1.6139, Think: 1.0000), Steps: 30
+Batch 410/625, Loss: 2.6070 (Task: 1.6070, Think: 1.0000), Steps: 30
+Batch 420/625, Loss: 2.5698 (Task: 1.5698, Think: 1.0000), Steps: 30
+Batch 430/625, Loss: 2.5518 (Task: 1.5518, Think: 1.0000), Steps: 30
+Batch 440/625, Loss: 2.5834 (Task: 1.5834, Think: 1.0000), Steps: 30
+Batch 450/625, Loss: 2.5908 (Task: 1.5908, Think: 1.0000), Steps: 30
+Batch 460/625, Loss: 2.5163 (Task: 1.5163, Think: 1.0000), Steps: 30
+Batch 470/625, Loss: 2.5476 (Task: 1.5476, Think: 1.0000), Steps: 30
+Batch 480/625, Loss: 2.5184 (Task: 1.5184, Think: 1.0000), Steps: 30
+Batch 490/625, Loss: 2.6079 (Task: 1.6079, Think: 1.0000), Steps: 30
+Batch 500/625, Loss: 2.5725 (Task: 1.5725, Think: 1.0000), Steps: 30
+Batch 510/625, Loss: 2.5389 (Task: 1.5389, Think: 1.0000), Steps: 30
+Batch 520/625, Loss: 2.6088 (Task: 1.6088, Think: 1.0000), Steps: 30
+Batch 530/625, Loss: 2.5973 (Task: 1.5973, Think: 1.0000), Steps: 30
+Batch 540/625, Loss: 2.5808 (Task: 1.5808, Think: 1.0000), Steps: 30
+Batch 550/625, Loss: 2.5925 (Task: 1.5925, Think: 1.0000), Steps: 30
+Batch 560/625, Loss: 2.6084 (Task: 1.6084, Think: 1.0000), Steps: 30
+Batch 570/625, Loss: 2.6222 (Task: 1.6222, Think: 1.0000), Steps: 30
+Batch 580/625, Loss: 2.5544 (Task: 1.5544, Think: 1.0000), Steps: 30
+Batch 590/625, Loss: 2.6034 (Task: 1.6034, Think: 1.0000), Steps: 30
+Batch 600/625, Loss: 2.5539 (Task: 1.5539, Think: 1.0000), Steps: 30
+Batch 610/625, Loss: 2.5808 (Task: 1.5808, Think: 1.0000), Steps: 30
+Batch 620/625, Loss: 2.5524 (Task: 1.5524, Think: 1.0000), Steps: 30
+Average thinking steps per puzzle: 1.88
+Average thinking epochs per puzzle: 0.06
+Average steps per thinking epoch: 30.00
+Average discarded tokens per puzzle: 0.00
+Average discard events per batch: 0.00
+Train Loss: 2.5694
+Val Loss: 1.3794, Digit Accuracy: 0.5328, Puzzle Accuracy: 0.0000, Avg Thinking Steps: 1.89, Avg Discarded Tokens: 0.00, Avg Discard Events: 0.00, Avg Thinking Epochs: 0.06, Avg Steps/Epoch: 30.00
+Current LR: 0.000300
+
+✓ New best model saved! Val Loss: 1.3794
+
+Saved checkpoint to sudoku_model_epoch_5.pt
+
+Epoch 6/100
+--------------------------------------------------
+Batch 0/625, Loss: 2.5184 (Task: 1.5184, Think: 1.0000), Steps: 30
+Batch 10/625, Loss: 2.4319 (Task: 1.4319, Think: 1.0000), Steps: 30
+Batch 20/625, Loss: 2.4250 (Task: 1.4250, Think: 1.0000), Steps: 30
+Batch 30/625, Loss: 2.3928 (Task: 1.3928, Think: 1.0000), Steps: 30
+Batch 40/625, Loss: 2.4724 (Task: 1.4724, Think: 1.0000), Steps: 30
+Batch 50/625, Loss: 2.4664 (Task: 1.4664, Think: 1.0000), Steps: 30
+Batch 60/625, Loss: 2.4258 (Task: 1.4258, Think: 1.0000), Steps: 30
+Batch 70/625, Loss: 2.4810 (Task: 1.4810, Think: 1.0000), Steps: 30
+Batch 80/625, Loss: 2.4881 (Task: 1.4881, Think: 1.0000), Steps: 30
+Batch 90/625, Loss: 2.4630 (Task: 1.4630, Think: 1.0000), Steps: 30
+Batch 100/625, Loss: 2.4849 (Task: 1.4849, Think: 1.0000), Steps: 30
+Batch 110/625, Loss: 2.4820 (Task: 1.4820, Think: 1.0000), Steps: 30
+Batch 120/625, Loss: 2.4078 (Task: 1.4078, Think: 1.0000), Steps: 30
+Batch 130/625, Loss: 2.4270 (Task: 1.4270, Think: 1.0000), Steps: 30
+Batch 140/625, Loss: 2.4949 (Task: 1.4949, Think: 1.0000), Steps: 30
+Batch 150/625, Loss: 2.4608 (Task: 1.4608, Think: 1.0000), Steps: 30
+Batch 160/625, Loss: 2.4793 (Task: 1.4793, Think: 1.0000), Steps: 30
+Batch 170/625, Loss: 2.4410 (Task: 1.4410, Think: 1.0000), Steps: 30
+Batch 180/625, Loss: 2.4620 (Task: 1.4620, Think: 1.0000), Steps: 30
+Batch 190/625, Loss: 2.4922 (Task: 1.4922, Think: 1.0000), Steps: 30
+Batch 200/625, Loss: 2.4883 (Task: 1.4883, Think: 1.0000), Steps: 30
+Batch 210/625, Loss: 2.4475 (Task: 1.4475, Think: 1.0000), Steps: 30
+Batch 220/625, Loss: 2.4553 (Task: 1.4553, Think: 1.0000), Steps: 30
+Batch 230/625, Loss: 2.4842 (Task: 1.4842, Think: 1.0000), Steps: 30
+Batch 240/625, Loss: 2.5370 (Task: 1.5370, Think: 1.0000), Steps: 30
+Batch 250/625, Loss: 2.5074 (Task: 1.5074, Think: 1.0000), Steps: 30
+Batch 260/625, Loss: 2.4496 (Task: 1.4496, Think: 1.0000), Steps: 30
+Batch 270/625, Loss: 2.4691 (Task: 1.4691, Think: 1.0000), Steps: 30
+Batch 280/625, Loss: 2.4229 (Task: 1.4229, Think: 1.0000), Steps: 30
+Batch 290/625, Loss: 2.4771 (Task: 1.4771, Think: 1.0000), Steps: 30
+Batch 300/625, Loss: 2.4783 (Task: 1.4783, Think: 1.0000), Steps: 30
+Batch 310/625, Loss: 2.4791 (Task: 1.4791, Think: 1.0000), Steps: 30
+Batch 320/625, Loss: 2.4946 (Task: 1.4946, Think: 1.0000), Steps: 30
+Batch 330/625, Loss: 2.4637 (Task: 1.4637, Think: 1.0000), Steps: 30
+Batch 340/625, Loss: 2.5105 (Task: 1.5105, Think: 1.0000), Steps: 30
+Batch 350/625, Loss: 2.4959 (Task: 1.4959, Think: 1.0000), Steps: 30
+Batch 360/625, Loss: 2.4703 (Task: 1.4703, Think: 1.0000), Steps: 30
+Batch 370/625, Loss: 2.4715 (Task: 1.4715, Think: 1.0000), Steps: 30
+Batch 380/625, Loss: 2.4693 (Task: 1.4693, Think: 1.0000), Steps: 30
+Batch 390/625, Loss: 2.5270 (Task: 1.5270, Think: 1.0000), Steps: 30
+Batch 400/625, Loss: 2.4684 (Task: 1.4684, Think: 1.0000), Steps: 30
+Batch 410/625, Loss: 2.4829 (Task: 1.4829, Think: 1.0000), Steps: 30
+Batch 420/625, Loss: 2.4904 (Task: 1.4904, Think: 1.0000), Steps: 30
+Batch 430/625, Loss: 2.5036 (Task: 1.5036, Think: 1.0000), Steps: 30
+Batch 440/625, Loss: 2.5352 (Task: 1.5352, Think: 1.0000), Steps: 30
+Batch 450/625, Loss: 2.4695 (Task: 1.4695, Think: 1.0000), Steps: 30
+Batch 460/625, Loss: 2.5330 (Task: 1.5330, Think: 1.0000), Steps: 30
+Batch 470/625, Loss: 2.5737 (Task: 1.5737, Think: 1.0000), Steps: 30
+Batch 480/625, Loss: 2.5220 (Task: 1.5220, Think: 1.0000), Steps: 30
+Batch 490/625, Loss: 2.5368 (Task: 1.5368, Think: 1.0000), Steps: 30
+Batch 500/625, Loss: 2.5400 (Task: 1.5400, Think: 1.0000), Steps: 30
+Batch 510/625, Loss: 2.4599 (Task: 1.4599, Think: 1.0000), Steps: 30
+Batch 520/625, Loss: 2.4788 (Task: 1.4788, Think: 1.0000), Steps: 30
+Batch 530/625, Loss: 2.4776 (Task: 1.4776, Think: 1.0000), Steps: 30
+Batch 540/625, Loss: 2.5413 (Task: 1.5413, Think: 1.0000), Steps: 30
+Batch 550/625, Loss: 2.4890 (Task: 1.4890, Think: 1.0000), Steps: 30
+Batch 560/625, Loss: 2.5117 (Task: 1.5117, Think: 1.0000), Steps: 30
+Batch 570/625, Loss: 2.4771 (Task: 1.4771, Think: 1.0000), Steps: 30
+Batch 580/625, Loss: 2.5104 (Task: 1.5104, Think: 1.0000), Steps: 30
+Batch 590/625, Loss: 2.4704 (Task: 1.4704, Think: 1.0000), Steps: 30
+Batch 600/625, Loss: 2.5188 (Task: 1.5188, Think: 1.0000), Steps: 30
+Batch 610/625, Loss: 2.4861 (Task: 1.4861, Think: 1.0000), Steps: 30
+Batch 620/625, Loss: 2.4827 (Task: 1.4827, Think: 1.0000), Steps: 30
+Average thinking steps per puzzle: 1.88
+Average thinking epochs per puzzle: 0.06
+Average steps per thinking epoch: 30.00
+Average discarded tokens per puzzle: 0.00
+Average discard events per batch: 0.00
+Train Loss: 2.4821
+Val Loss: 1.2838, Digit Accuracy: 0.5678, Puzzle Accuracy: 0.0000, Avg Thinking Steps: 1.89, Avg Discarded Tokens: 0.00, Avg Discard Events: 0.00, Avg Thinking Epochs: 0.06, Avg Steps/Epoch: 30.00
+Current LR: 0.000300
+
+✓ New best model saved! Val Loss: 1.2838
+
+Epoch 7/100
+--------------------------------------------------
+Batch 0/625, Loss: 2.3644 (Task: 1.3644, Think: 1.0000), Steps: 30
+Batch 10/625, Loss: 2.3306 (Task: 1.3306, Think: 1.0000), Steps: 30
+Batch 20/625, Loss: 2.3709 (Task: 1.3709, Think: 1.0000), Steps: 30
+Batch 30/625, Loss: 2.3625 (Task: 1.3625, Think: 1.0000), Steps: 30
+Batch 40/625, Loss: 2.4023 (Task: 1.4023, Think: 1.0000), Steps: 30
+Batch 50/625, Loss: 2.3031 (Task: 1.3031, Think: 1.0000), Steps: 30
+Batch 60/625, Loss: 2.3697 (Task: 1.3697, Think: 1.0000), Steps: 30
+Batch 70/625, Loss: 2.3750 (Task: 1.3750, Think: 1.0000), Steps: 30
+Batch 80/625, Loss: 2.3427 (Task: 1.3427, Think: 1.0000), Steps: 30
+Batch 90/625, Loss: 2.3710 (Task: 1.3710, Think: 1.0000), Steps: 30
+Batch 100/625, Loss: 2.3807 (Task: 1.3807, Think: 1.0000), Steps: 30
+Batch 110/625, Loss: 2.3576 (Task: 1.3576, Think: 1.0000), Steps: 30
+Batch 120/625, Loss: 2.4419 (Task: 1.4419, Think: 1.0000), Steps: 30
+Batch 130/625, Loss: 2.4297 (Task: 1.4297, Think: 1.0000), Steps: 30
+Batch 140/625, Loss: 2.4288 (Task: 1.4288, Think: 1.0000), Steps: 30
+Batch 150/625, Loss: 2.4405 (Task: 1.4405, Think: 1.0000), Steps: 30
+Batch 160/625, Loss: 2.4330 (Task: 1.4330, Think: 1.0000), Steps: 30
+Batch 170/625, Loss: 2.4189 (Task: 1.4189, Think: 1.0000), Steps: 30
+Batch 180/625, Loss: 2.3638 (Task: 1.3638, Think: 1.0000), Steps: 30
+Batch 190/625, Loss: 2.4563 (Task: 1.4563, Think: 1.0000), Steps: 30
+Batch 200/625, Loss: 2.3400 (Task: 1.3400, Think: 1.0000), Steps: 30
+Batch 210/625, Loss: 2.4109 (Task: 1.4109, Think: 1.0000), Steps: 30
+Batch 220/625, Loss: 2.4017 (Task: 1.4017, Think: 1.0000), Steps: 30
+Batch 230/625, Loss: 2.3795 (Task: 1.3795, Think: 1.0000), Steps: 30
+Batch 240/625, Loss: 2.3892 (Task: 1.3892, Think: 1.0000), Steps: 30
+Batch 250/625, Loss: 2.3986 (Task: 1.3986, Think: 1.0000), Steps: 30
+Batch 260/625, Loss: 2.3808 (Task: 1.3808, Think: 1.0000), Steps: 30
+Batch 270/625, Loss: 2.3843 (Task: 1.3843, Think: 1.0000), Steps: 30
+Batch 280/625, Loss: 2.3777 (Task: 1.3777, Think: 1.0000), Steps: 30
+Batch 290/625, Loss: 2.3732 (Task: 1.3732, Think: 1.0000), Steps: 30
+Batch 300/625, Loss: 2.4169 (Task: 1.4169, Think: 1.0000), Steps: 30
+Batch 310/625, Loss: 2.3803 (Task: 1.3803, Think: 1.0000), Steps: 30
+Batch 320/625, Loss: 2.3970 (Task: 1.3970, Think: 1.0000), Steps: 30
+Batch 330/625, Loss: 2.4526 (Task: 1.4526, Think: 1.0000), Steps: 30
+Batch 340/625, Loss: 2.3836 (Task: 1.3836, Think: 1.0000), Steps: 30
+Batch 350/625, Loss: 2.4433 (Task: 1.4433, Think: 1.0000), Steps: 30
+Batch 360/625, Loss: 2.4127 (Task: 1.4127, Think: 1.0000), Steps: 30
+Batch 370/625, Loss: 2.4039 (Task: 1.4039, Think: 1.0000), Steps: 30
+Batch 380/625, Loss: 2.4263 (Task: 1.4263, Think: 1.0000), Steps: 30
+Batch 390/625, Loss: 2.4291 (Task: 1.4291, Think: 1.0000), Steps: 30
+Batch 400/625, Loss: 2.4419 (Task: 1.4419, Think: 1.0000), Steps: 30
+Batch 410/625, Loss: 2.3975 (Task: 1.3975, Think: 1.0000), Steps: 30
+Batch 420/625, Loss: 2.4470 (Task: 1.4470, Think: 1.0000), Steps: 30
+Batch 430/625, Loss: 2.4384 (Task: 1.4384, Think: 1.0000), Steps: 30
+Batch 440/625, Loss: 2.3840 (Task: 1.3840, Think: 1.0000), Steps: 30
+Batch 450/625, Loss: 2.4455 (Task: 1.4455, Think: 1.0000), Steps: 30
+Batch 460/625, Loss: 2.3655 (Task: 1.3655, Think: 1.0000), Steps: 30
+Batch 470/625, Loss: 2.4298 (Task: 1.4298, Think: 1.0000), Steps: 30
+Batch 480/625, Loss: 2.4212 (Task: 1.4212, Think: 1.0000), Steps: 30
+Batch 490/625, Loss: 2.4537 (Task: 1.4537, Think: 1.0000), Steps: 30
+Batch 500/625, Loss: 2.4038 (Task: 1.4038, Think: 1.0000), Steps: 30
+Batch 510/625, Loss: 2.3970 (Task: 1.3970, Think: 1.0000), Steps: 30
+Batch 520/625, Loss: 2.3594 (Task: 1.3594, Think: 1.0000), Steps: 30
+Batch 530/625, Loss: 2.4473 (Task: 1.4473, Think: 1.0000), Steps: 30
+Batch 540/625, Loss: 2.4828 (Task: 1.4828, Think: 1.0000), Steps: 30
+Batch 550/625, Loss: 2.4921 (Task: 1.4921, Think: 1.0000), Steps: 30
+Batch 560/625, Loss: 2.4231 (Task: 1.4231, Think: 1.0000), Steps: 30
+Batch 570/625, Loss: 2.3782 (Task: 1.3782, Think: 1.0000), Steps: 30
+Batch 580/625, Loss: 2.4382 (Task: 1.4382, Think: 1.0000), Steps: 30
+Batch 590/625, Loss: 2.4481 (Task: 1.4481, Think: 1.0000), Steps: 30
+Batch 600/625, Loss: 2.4267 (Task: 1.4267, Think: 1.0000), Steps: 30
+Batch 610/625, Loss: 2.4781 (Task: 1.4781, Think: 1.0000), Steps: 30
+Batch 620/625, Loss: 2.4277 (Task: 1.4277, Think: 1.0000), Steps: 30
+Average thinking steps per puzzle: 1.88
+Average thinking epochs per puzzle: 0.06
+Average steps per thinking epoch: 30.00
+Average discarded tokens per puzzle: 0.00
+Average discard events per batch: 0.00
+Train Loss: 2.4060
+Val Loss: 1.1985, Digit Accuracy: 0.5976, Puzzle Accuracy: 0.0000, Avg Thinking Steps: 1.89, Avg Discarded Tokens: 0.00, Avg Discard Events: 0.00, Avg Thinking Epochs: 0.06, Avg Steps/Epoch: 30.00
+Current LR: 0.000300
+
+✓ New best model saved! Val Loss: 1.1985
+
+Epoch 8/100
+--------------------------------------------------
+Batch 0/625, Loss: 2.2872 (Task: 1.2872, Think: 1.0000), Steps: 30
+Batch 10/625, Loss: 2.2997 (Task: 1.2997, Think: 1.0000), Steps: 30
+Batch 20/625, Loss: 2.2735 (Task: 1.2735, Think: 1.0000), Steps: 30
+Batch 30/625, Loss: 2.3265 (Task: 1.3265, Think: 1.0000), Steps: 30
+Batch 40/625, Loss: 2.2975 (Task: 1.2975, Think: 1.0000), Steps: 30
+Batch 50/625, Loss: 2.2937 (Task: 1.2937, Think: 1.0000), Steps: 30
+Batch 60/625, Loss: 2.2523 (Task: 1.2523, Think: 1.0000), Steps: 30
+Batch 70/625, Loss: 2.3252 (Task: 1.3252, Think: 1.0000), Steps: 30
+Batch 80/625, Loss: 2.2855 (Task: 1.2855, Think: 1.0000), Steps: 30
+Batch 90/625, Loss: 2.3092 (Task: 1.3092, Think: 1.0000), Steps: 30
+Batch 100/625, Loss: 2.2946 (Task: 1.2946, Think: 1.0000), Steps: 30
+Batch 110/625, Loss: 2.2964 (Task: 1.2964, Think: 1.0000), Steps: 30
+Batch 120/625, Loss: 2.3091 (Task: 1.3091, Think: 1.0000), Steps: 30
+Batch 130/625, Loss: 2.3288 (Task: 1.3288, Think: 1.0000), Steps: 30
+Batch 140/625, Loss: 2.3570 (Task: 1.3570, Think: 1.0000), Steps: 30
+Batch 150/625, Loss: 2.3484 (Task: 1.3484, Think: 1.0000), Steps: 30
+Batch 160/625, Loss: 2.3688 (Task: 1.3688, Think: 1.0000), Steps: 30
+Batch 170/625, Loss: 2.3088 (Task: 1.3088, Think: 1.0000), Steps: 30
+Batch 180/625, Loss: 2.3539 (Task: 1.3539, Think: 1.0000), Steps: 30
+Batch 190/625, Loss: 2.3245 (Task: 1.3245, Think: 1.0000), Steps: 30
+Batch 200/625, Loss: 2.3494 (Task: 1.3494, Think: 1.0000), Steps: 30
+Batch 210/625, Loss: 2.2806 (Task: 1.2806, Think: 1.0000), Steps: 30
+Batch 220/625, Loss: 2.3261 (Task: 1.3261, Think: 1.0000), Steps: 30
+Batch 230/625, Loss: 2.3671 (Task: 1.3671, Think: 1.0000), Steps: 30
+Batch 240/625, Loss: 2.3534 (Task: 1.3534, Think: 1.0000), Steps: 30
+Batch 250/625, Loss: 2.3675 (Task: 1.3675, Think: 1.0000), Steps: 30
+Batch 260/625, Loss: 2.3681 (Task: 1.3681, Think: 1.0000), Steps: 30
+Batch 270/625, Loss: 2.3658 (Task: 1.3658, Think: 1.0000), Steps: 30
+Batch 280/625, Loss: 2.3197 (Task: 1.3197, Think: 1.0000), Steps: 30
+Batch 290/625, Loss: 2.3095 (Task: 1.3095, Think: 1.0000), Steps: 30
+Batch 300/625, Loss: 2.3489 (Task: 1.3489, Think: 1.0000), Steps: 30
+Batch 310/625, Loss: 2.3185 (Task: 1.3185, Think: 1.0000), Steps: 30
+Batch 320/625, Loss: 2.2762 (Task: 1.2762, Think: 1.0000), Steps: 30
+Batch 330/625, Loss: 2.3519 (Task: 1.3519, Think: 1.0000), Steps: 30
+Batch 340/625, Loss: 2.3442 (Task: 1.3442, Think: 1.0000), Steps: 30
+Batch 350/625, Loss: 2.3486 (Task: 1.3486, Think: 1.0000), Steps: 30
+Batch 360/625, Loss: 2.2944 (Task: 1.2944, Think: 1.0000), Steps: 30
+Batch 370/625, Loss: 2.3442 (Task: 1.3442, Think: 1.0000), Steps: 30
+Batch 380/625, Loss: 2.3577 (Task: 1.3577, Think: 1.0000), Steps: 30
+Batch 390/625, Loss: 2.3919 (Task: 1.3919, Think: 1.0000), Steps: 30
+Batch 400/625, Loss: 2.3082 (Task: 1.3082, Think: 1.0000), Steps: 30
+Batch 410/625, Loss: 2.3332 (Task: 1.3332, Think: 1.0000), Steps: 30
+Batch 420/625, Loss: 2.3427 (Task: 1.3427, Think: 1.0000), Steps: 30
+Batch 430/625, Loss: 2.3296 (Task: 1.3296, Think: 1.0000), Steps: 30
+Batch 440/625, Loss: 2.3348 (Task: 1.3348, Think: 1.0000), Steps: 30
+Batch 450/625, Loss: 2.3503 (Task: 1.3503, Think: 1.0000), Steps: 30
+Batch 460/625, Loss: 2.3489 (Task: 1.3489, Think: 1.0000), Steps: 30
+Batch 470/625, Loss: 2.3382 (Task: 1.3382, Think: 1.0000), Steps: 30
+Batch 480/625, Loss: 2.3398 (Task: 1.3398, Think: 1.0000), Steps: 30
+Batch 490/625, Loss: 2.3523 (Task: 1.3523, Think: 1.0000), Steps: 30
+Batch 500/625, Loss: 2.3474 (Task: 1.3474, Think: 1.0000), Steps: 30
+Batch 510/625, Loss: 2.3198 (Task: 1.3198, Think: 1.0000), Steps: 30
+Batch 520/625, Loss: 2.3148 (Task: 1.3148, Think: 1.0000), Steps: 30
+Batch 530/625, Loss: 2.3413 (Task: 1.3413, Think: 1.0000), Steps: 30
+Batch 540/625, Loss: 2.4150 (Task: 1.4150, Think: 1.0000), Steps: 30
+Batch 550/625, Loss: 2.3375 (Task: 1.3375, Think: 1.0000), Steps: 30
+Batch 560/625, Loss: 2.3912 (Task: 1.3912, Think: 1.0000), Steps: 30
+Batch 570/625, Loss: 2.3200 (Task: 1.3200, Think: 1.0000), Steps: 30
+Batch 580/625, Loss: 2.4041 (Task: 1.4041, Think: 1.0000), Steps: 30
+Batch 590/625, Loss: 2.3740 (Task: 1.3740, Think: 1.0000), Steps: 30
+Batch 600/625, Loss: 2.3723 (Task: 1.3723, Think: 1.0000), Steps: 30
+Batch 610/625, Loss: 2.3546 (Task: 1.3546, Think: 1.0000), Steps: 30
+Batch 620/625, Loss: 2.3698 (Task: 1.3698, Think: 1.0000), Steps: 30
+Average thinking steps per puzzle: 1.88
+Average thinking epochs per puzzle: 0.06
+Average steps per thinking epoch: 30.00
+Average discarded tokens per puzzle: 0.00
+Average discard events per batch: 0.00
+Train Loss: 2.3382
+Val Loss: 1.1231, Digit Accuracy: 0.6238, Puzzle Accuracy: 0.0000, Avg Thinking Steps: 1.89, Avg Discarded Tokens: 0.00, Avg Discard Events: 0.00, Avg Thinking Epochs: 0.06, Avg Steps/Epoch: 30.00
+Current LR: 0.000300
+
+✓ New best model saved! Val Loss: 1.1231
+
+Epoch 9/100
+--------------------------------------------------
+Batch 0/625, Loss: 2.2477 (Task: 1.2477, Think: 1.0000), Steps: 30
+Batch 10/625, Loss: 2.2451 (Task: 1.2451, Think: 1.0000), Steps: 30
+Batch 20/625, Loss: 2.2016 (Task: 1.2016, Think: 1.0000), Steps: 30
+Batch 30/625, Loss: 2.3064 (Task: 1.3064, Think: 1.0000), Steps: 30
+Batch 40/625, Loss: 2.2325 (Task: 1.2325, Think: 1.0000), Steps: 30
+Batch 50/625, Loss: 2.2302 (Task: 1.2302, Think: 1.0000), Steps: 30
+Batch 60/625, Loss: 2.2379 (Task: 1.2379, Think: 1.0000), Steps: 30
+Batch 70/625, Loss: 2.2354 (Task: 1.2354, Think: 1.0000), Steps: 30
+Batch 80/625, Loss: 2.1800 (Task: 1.1800, Think: 1.0000), Steps: 30
+Batch 90/625, Loss: 2.2218 (Task: 1.2218, Think: 1.0000), Steps: 30
+Batch 100/625, Loss: 2.2458 (Task: 1.2458, Think: 1.0000), Steps: 30
+Traceback (most recent call last):
+  File "/home/kali/TransfomerLearningProject/main.py", line 555, in <module>
+    main()
+  File "/home/kali/TransfomerLearningProject/main.py", line 423, in main
+    train_loss = train_epoch(
+                 ^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/main.py", line 170, in train_epoch
+    logits, thinking_history, num_steps, thinking_stats = model(
+                                                          ^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/main.py", line 124, in forward
+    logits, thinking_history, num_steps, thinking_metrics = self.transformer(
+                                                            ^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/Transformer.py", line 144, in forward
+    transformed = self.transformer(sequence)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/transformer.py", line 524, in forward
+    output = mod(
+             ^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/transformer.py", line 935, in forward
+    + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/transformer.py", line 949, in _sa_block
+    x = self.self_attn(
+        ^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/modules/activation.py", line 1488, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/TransfomerLearningProject/soduko_env/lib/python3.12/site-packages/torch/nn/functional.py", line 6491, in multi_head_attention_forward
+    attn_output.permute(2, 0, 1, 3).contiguous().view(bsz * tgt_len, embed_dim)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
